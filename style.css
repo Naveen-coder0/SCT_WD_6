@@ -1,0 +1,127 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:linear-gradient(135deg,#141e30,#243b55);
+}
+
+.todo-container{
+  width:450px;
+  padding:35px;
+  border-radius:25px;
+  backdrop-filter:blur(20px);
+  background:rgba(255,255,255,0.08);
+  box-shadow:0 25px 50px rgba(0,0,0,0.6);
+  color:white;
+  animation:fadeIn 0.8s ease forwards;
+}
+
+@keyframes fadeIn{
+  from{opacity:0; transform:translateY(40px);}
+  to{opacity:1; transform:translateY(0);}
+}
+
+h1{
+  text-align:center;
+  margin-bottom:25px;
+  font-weight:600;
+  letter-spacing:1px;
+}
+
+.input-section{
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+  margin-bottom:25px;
+}
+
+input{
+  padding:12px;
+  border-radius:12px;
+  border:none;
+  outline:none;
+  background:rgba(255,255,255,0.15);
+  color:white;
+  font-size:14px;
+}
+
+input::placeholder{
+  color:rgba(255,255,255,0.7);
+}
+
+button{
+  padding:12px;
+  border:none;
+  border-radius:12px;
+  cursor:pointer;
+  font-weight:500;
+  transition:0.2s;
+  background:linear-gradient(135deg,#00f5ff,#00ff87);
+  color:black;
+}
+
+button:hover{
+  transform:scale(1.05);
+  box-shadow:0 0 15px #00ff87;
+}
+
+ul{
+  list-style:none;
+}
+
+li{
+  background:rgba(255,255,255,0.12);
+  padding:15px;
+  border-radius:15px;
+  margin-bottom:12px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  transition:0.2s;
+}
+
+li:hover{
+  transform:translateY(-3px);
+  background:rgba(255,255,255,0.18);
+}
+
+.task-info{
+  display:flex;
+  flex-direction:column;
+}
+
+.task-date{
+  font-size:12px;
+  opacity:0.7;
+  margin-top:3px;
+}
+
+.completed{
+  text-decoration:line-through;
+  opacity:0.6;
+}
+
+.actions{
+  display:flex;
+  gap:8px;
+}
+
+.actions button{
+  padding:6px 10px;
+  border-radius:8px;
+  font-size:12px;
+  background:rgba(255,255,255,0.2);
+  color:white;
+}
+
+.actions button:hover{
+  background:#06b6d4;
+}
